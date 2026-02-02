@@ -130,3 +130,4 @@ The contact form currently shows a success message. To connect it to a backend:
 
 © 2026 DentoHive. All rights reserved.
 # DentoHiveLanding
+# Den2 Dental Supplies Website - Complete Translation System
