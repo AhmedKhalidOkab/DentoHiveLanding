@@ -1,0 +1,249 @@
+/* =====================================================
+   LEGAL PAGE STYLES
+   ===================================================== */
+
+/* Legal Hero Section */
+.legal-hero {
+    background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+    color: var(--color-white);
+    padding: 120px 0 60px;
+    text-align: center;
+}
+
+.legal-hero h1 {
+    color: var(--color-white);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 16px;
+}
+
+.legal-hero p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.125rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Legal Navigation Tabs */
+.legal-navigation {
+    background-color: var(--color-white);
+    border-bottom: 2px solid var(--color-border);
+    position: sticky;
+    top: 80px;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+}
+
+.legal-nav-tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 16px 0;
+    -webkit-overflow-scrolling: touch;
+}
+
+.legal-nav-tabs::-webkit-scrollbar {
+    height: 4px;
+}
+
+.legal-nav-tabs::-webkit-scrollbar-thumb {
+    background-color: var(--color-primary);
+    border-radius: 4px;
+}
+
+.legal-tab {
+    flex-shrink: 0;
+    padding: 12px 24px;
+    background-color: transparent;
+    border: 2px solid var(--color-border);
+    border-radius: 8px;
+    color: var(--color-text);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.legal-tab:hover {
+    border-color: var(--color-primary);
+    background-color: rgba(46, 174, 142, 0.05);
+}
+
+.legal-tab.active {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* Legal Content */
+.legal-content {
+    padding: 60px 0 100px;
+    background-color: var(--color-background);
+}
+
+.legal-section {
+    display: none;
+}
+
+.legal-section.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.legal-card {
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-lg);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.legal-card h2 {
+    color: var(--color-primary-dark);
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.last-updated {
+    color: var(--color-text-light);
+    font-size: 0.875rem;
+    font-style: italic;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.legal-text {
+    color: var(--color-text);
+    line-height: 1.8;
+}
+
+.legal-text h3 {
+    color: var(--color-primary-dark);
+    font-size: 1.375rem;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.legal-text h3:first-child {
+    margin-top: 0;
+}
+
+.legal-text p {
+    margin-bottom: 16px;
+    color: var(--color-text);
+}
+
+.legal-text ul,
+.legal-text ol {
+    margin: 16px 0 24px 24px;
+    color: var(--color-text);
+}
+
+.legal-text li {
+    margin-bottom: 12px;
+    padding-left: 8px;
+    line-height: 1.7;
+}
+
+.legal-text ul li {
+    list-style-type: disc;
+}
+
+.legal-text ol li {
+    list-style-type: decimal;
+}
+
+.legal-text strong {
+    color: var(--color-primary-dark);
+    font-weight: 600;
+}
+
+.legal-text a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.legal-text a:hover {
+    color: var(--color-secondary);
+}
+
+/* Highlight Boxes */
+.legal-highlight {
+    background-color: rgba(46, 174, 142, 0.1);
+    border-left: 4px solid var(--color-primary);
+    padding: 20px;
+    margin: 24px 0;
+    border-radius: 8px;
+}
+
+.legal-highlight h4 {
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .legal-hero {
+        padding: 100px 0 40px;
+    }
+
+    .legal-navigation {
+        top: 70px;
+    }
+
+    .legal-nav-tabs {
+        padding: 12px 0;
+    }
+
+    .legal-tab {
+        padding: 10px 20px;
+        font-size: 0.875rem;
+    }
+
+    .legal-content {
+        padding: 40px 0 60px;
+    }
+
+    .legal-card {
+        padding: 32px 24px;
+    }
+
+    .legal-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .legal-text h3 {
+        font-size: 1.125rem;
+        margin-top: 32px;
+    }
+
+    .legal-text ul,
+    .legal-text ol {
+        margin-left: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .legal-card {
+        padding: 24px 16px;
+    }
+
+    .legal-text ul,
+    .legal-text ol {
+        margin-left: 12px;
+    }
+}
